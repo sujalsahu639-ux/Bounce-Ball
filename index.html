@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Time</title>
+    <center>
+    <style>
+        body {
+            background-color: black;
+            animation-name: path;
+            animation-duration: 2s;
+            animation-iteration-count: infinite;
+        }
+
+        .bounce {
+            border: 2px solid rgb(252, 2, 2);
+            background-color: yellow;
+            height: 200px;
+            border-radius: 50%;
+            width: 200px;
+            animation-name: bounce;
+            animation-duration: 1s;
+            animation-iteration-count: infinite;
+        }
+        @keyframes bounce {
+            0% {
+               transform: translateY(0); 
+            }
+            50% {
+                transform: translateY(500px);
+            }
+            100% {
+                transform: translateY(0);
+            }
+        }
+        @keyframes path {
+            0% {background-color: rgb(62, 148, 235);}
+            20% {background-color: rgb(7, 15, 65);}
+            40% {background-color: rgb(12, 95, 90);}
+             60% {background-color: rgb(48, 206, 85);}
+            80% {background-color: rgb(236, 140, 22);}
+            100% {background-color: rgb(228, 84, 7);}
+        }
+
+    </style>
+    
+</head>
+<body>
+    <div class="bounce"></div>
+</body>
+</center>
+</html>
